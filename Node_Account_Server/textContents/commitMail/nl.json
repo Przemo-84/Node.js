@@ -1,0 +1,10 @@
+{
+  "commitMail": {
+    "title_1": "Verificatie bevestigd:",
+    "description_1": "Bedankt voor het verifiëren. Je account is succesvol aangemaakt. Als je vragen hebt, neem dan contact met ons op via e-mail: [email]<br><br>We wensen je een fijne dag."
+  },
+  "veryfiMailError": {
+    "title_1": "Verificatiefout:",
+    "description_1": "Bedankt dat je je account hebt proberen te verifiëren. Helaas is je verificatielink verlopen. Als je je bij ons wilt registreren, vul het formulier dan opnieuw in.<br><br>We wensen je een fijne dag."
+  }
+}

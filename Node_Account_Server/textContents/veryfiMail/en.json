@@ -1,0 +1,10 @@
+{
+  "accept_language": "en",
+  "email_topic": "Confirm your email address to join our platform!",
+  "title_1": "Hi [name]",
+  "description_1": "Thank you for your interest in our platform! To complete your registration, click the button below to confirm that the email address you provided, [adres e-mail], is correct and belongs to you.",
+  "commit_button": "CONFIRM",
+  "description_2": "By clicking the button above, you agree to create an account with us. If you did not register for our platform or simply do not want your email address to be used, do not click the button. See you soon! Our Team",
+  "title_2": "Additional information about data processing:",
+  "description_3": "Our platform cares about your privacy. Your data will be stored in accordance with our personal data protection policy and processed only to provide information about how our platform operates. You can request the removal of your email address from our database at any time."
+}

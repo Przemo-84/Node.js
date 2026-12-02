@@ -1,0 +1,10 @@
+{
+  "accept_language": "fr",
+  "email_topic": "Confirmez votre adresse e-mail pour rejoindre notre plateforme !",
+  "title_1": "Bonjour [name]",
+  "description_1": "Merci de l’intérêt que vous portez à notre plateforme ! Pour terminer votre inscription, cliquez sur le bouton ci-dessous afin de confirmer que l’adresse e-mail que vous avez indiquée, [adres e-mail], est correcte et vous appartient.",
+  "commit_button": "CONFIRMER",
+  "description_2": "En cliquant sur le bouton ci-dessus, vous acceptez la création de votre compte chez nous. Si vous ne vous êtes pas inscrit(e) sur notre plateforme ou si vous ne souhaitez tout simplement pas que votre adresse e-mail soit utilisée, ne cliquez pas sur le bouton. À bientôt ! Notre équipe",
+  "title_2": "Informations complémentaires sur le traitement des données :",
+  "description_3": "Notre plateforme veille au respect de votre vie privée. Vos données seront conservées conformément à notre politique de protection des données personnelles et traitées uniquement à des fins d’information concernant le fonctionnement de notre plateforme. Vous pouvez demander à tout moment la suppression de votre adresse e-mail de notre base de données."
+}

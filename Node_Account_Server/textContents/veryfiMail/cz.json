@@ -1,0 +1,10 @@
+{
+  "accept_language": "cs",
+  "email_topic": "Potvrďte svou e-mailovou adresu a připojte se k naší platformě!",
+  "title_1": "Dobrý den, [name]",
+  "description_1": "Děkujeme za váš zájem o naši platformu! Registraci dokončíte kliknutím na tlačítko níže, kterým potvrdíte, že vámi uvedená e-mailová adresa [adres e-mail] je správná a patří vám.",
+  "commit_button": "POTVRDIT",
+  "description_2": "Kliknutím na výše uvedené tlačítko souhlasíte s vytvořením účtu u nás. Pokud jste se na naší platformě neregistrovali nebo si jednoduše nepřejete, aby byla vaše e-mailová adresa použita, na tlačítko neklikejte. Brzy na viděnou! Náš tým",
+  "title_2": "Další informace o zpracování údajů:",
+  "description_3": "Na naší platformě dbáme na vaše soukromí. Vaše údaje budou uchovávány v souladu s našimi zásadami ochrany osobních údajů a zpracovávány pouze za účelem informování o fungování naší platformy. Kdykoli můžete požádat o odstranění své e-mailové adresy z naší databáze."
+}

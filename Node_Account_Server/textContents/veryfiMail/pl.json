@@ -1,0 +1,9 @@
+{   "accept_language" : "pl",
+    "email_topic" : "Potwierdź swój adres e-mail, aby dołączyć do Naszej Platformy!",
+    "title_1" : "Cześć [name]",
+    "description_1" : "Dziękujemy za Twoje zainteresowanie Naszą Platformą! Aby zakończyć proces rejestracji, kliknij przycisk poniżej, potwierdzając, że podany przez Ciebie adres e-mail [adres e-mail] jest prawidłowy i należy do Ciebie.",
+    "commit_button" : "POTWIERDŹ",
+    "description_2" : "Klikając przycisk powyżej, zgadzasz się na założenie u nas swojego konta. Jeśli to nie Ty zarejestrowałeś(-aś) się na Naszą Platformę lub po prostu nie chcesz, aby Twój adres e-mail został użyty, to nie klikaj przycisku. Do zobaczenia wkrótce! Nasz Zespół",
+    "title_2" : "Dodatkowe informacje o przetwarzaniu danych:",
+    "description_3" : "Nasza Platforma dba o Twoją prywatność. Twoje dane będą przechowywane zgodnie z naszymi zasadami ochrony danych osobowych i będą przetwarzane tylko w celach informacyjnych dotyczących działania naszej platformy. W każdym momencie możesz poprosić o usunięcie swojego adresu z naszej bazy."
+}

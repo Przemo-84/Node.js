@@ -1,0 +1,21 @@
+{
+    "email":"",
+    "name":"XXXXXXX",
+    "surname":"XXXXXX",
+    "address": {
+        "street" : "",
+        "postCode" : "",
+        "city" : "",
+        "country"  :""
+    },
+    "tel" : "",
+    "config" :{
+        "user" : "",
+        "double_panel" : false,
+        "tasks" : {
+            "regulationCommit" : false,
+            "configAccount"  : false
+        }
+
+    }
+}

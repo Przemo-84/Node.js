@@ -1,0 +1,10 @@
+{
+    "commitMail" : {
+        "title_1" : "Potwierdzenie weryfikacji:",
+        "description_1" : "Dziękujemy za weryfikację. Twoje konto zostało pomyślnie utworzone. W razie jakiś pytań proszę o kontakt na naszą skrzynkę email: [email]<br><br>Życzymy miłego dnia."
+    },
+    "veryfiMailError" : {
+        "title_1" : "Błąd weryfikacji:",
+        "description_1" : "Dziękujemy za próbę weryfikacji. Niestety twój link do weryfikacji już wygasł. W celu zapisania się do naszej bazy proszę o ponowne wysłanie formularza.<br><br>Życzymy miłego dnia."
+    }
+}

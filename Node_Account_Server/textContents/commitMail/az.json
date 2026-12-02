@@ -1,0 +1,10 @@
+{
+  "commitMail": {
+    "title_1": "Təsdiqləmə tamamlandı:",
+    "description_1": "Təsdiqləmə üçün təşəkkür edirik. Hesabınız uğurla yaradıldı. Suallarınız varsa, bizimlə bu e-poçt ünvanı vasitəsilə əlaqə saxlayın: [email]<br><br>Sizə xoş gün arzulayırıq."
+  },
+  "veryfiMailError": {
+    "title_1": "Təsdiqləmə xətası:",
+    "description_1": "Hesabınızı təsdiqləməyə çalışdığınız üçün təşəkkür edirik. Təəssüf ki, təsdiqləmə linkinizin müddəti bitib. Bazamıza qeydiyyatdan keçmək üçün formanı yenidən göndərin.<br><br>Sizə xoş gün arzulayırıq."
+  }
+}

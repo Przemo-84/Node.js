@@ -1,0 +1,14 @@
+{
+  "signin_users": [
+    {
+      "user_id": "9c804463-251a-475e-a10d-38c35f730d34",
+      "s_key": "49359b60-724d-4e4d-8739-f27a5dc31439",
+      "api_ext_key": "H2kHVuPeftK7iaktPiRdUkYNsL1g8_uUdZSOZEFrJznjIza82w6ZXdHxDpWvyhuu",
+      "userName": "p.chliszcz@gmail.com",
+      "ip": "192.168.8.196",
+      "lastRequest": "2026-11-30T20:46:12.363Z",
+      "secChUa": "\"Not.A/Brand\";v=\"24\", \"Chromium\";v=\"158\"",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+    }
+  ]
+}

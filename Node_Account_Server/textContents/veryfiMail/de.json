@@ -1,0 +1,10 @@
+{
+  "accept_language": "de",
+  "email_topic": "Bestätigen Sie Ihre E-Mail-Adresse, um unserer Plattform beizutreten!",
+  "title_1": "Hallo [name]",
+  "description_1": "Vielen Dank für Ihr Interesse an unserer Plattform! Um Ihre Registrierung abzuschließen, klicken Sie bitte auf die Schaltfläche unten und bestätigen Sie, dass die von Ihnen angegebene E-Mail-Adresse [adres e-mail] korrekt ist und Ihnen gehört.",
+  "commit_button": "BESTÄTIGEN",
+  "description_2": "Mit einem Klick auf die obige Schaltfläche stimmen Sie der Erstellung eines Kontos bei uns zu. Wenn Sie sich nicht auf unserer Plattform registriert haben oder nicht möchten, dass Ihre E-Mail-Adresse verwendet wird, klicken Sie bitte nicht auf die Schaltfläche. Bis bald! Ihr Team",
+  "title_2": "Weitere Informationen zur Datenverarbeitung:",
+  "description_3": "Der Schutz Ihrer Privatsphäre ist uns wichtig. Ihre Daten werden gemäß unserer Datenschutzerklärung gespeichert und ausschließlich verarbeitet, um Sie über den Betrieb unserer Plattform zu informieren. Sie können jederzeit beantragen, dass Ihre E-Mail-Adresse aus unserer Datenbank gelöscht wird."
+}

@@ -1,0 +1,10 @@
+{
+  "commitMail": {
+    "title_1": "Ověření potvrzeno:",
+    "description_1": "Děkujeme za ověření. Váš účet byl úspěšně vytvořen. V případě dotazů nás prosím kontaktujte na e-mailu: [email]<br><br>Přejeme vám hezký den."
+  },
+  "veryfiMailError": {
+    "title_1": "Chyba ověření:",
+    "description_1": "Děkujeme za pokus o ověření. Váš ověřovací odkaz bohužel vypršel. Chcete-li se zaregistrovat do naší databáze, odešlete prosím formulář znovu.<br><br>Přejeme vám hezký den."
+  }
+}

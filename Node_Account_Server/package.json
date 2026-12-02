@@ -1,0 +1,29 @@
+{
+  "name": "Node Account Server",
+  "version": "1.0.0",
+  "description": "Account Server for api",
+  "main": "main.js",
+  "author": "Przemysław Chliszcz",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --env-file=.env main.js"
+  },
+  "languageWorkers:node:arguments": "--inspect=5858",
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "certbot": "^5.0.3",
+    "colors": "^1.4.0",
+    "cookie-parse": "^0.4.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "email-validator": "^2.0.4",
+    "express": "^4.19.2",
+    "keygenerator": "^1.0.4",
+    "legacy-encoding": "^3.0.0",
+    "nodemailer": "^7.0.9",
+    "postgres": "^3.4.4",
+    "uuid4": "^2.0.3"
+  }
+}

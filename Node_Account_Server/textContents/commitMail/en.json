@@ -1,0 +1,10 @@
+{
+  "commitMail": {
+    "title_1": "Verification confirmed:",
+    "description_1": "Thank you for verifying your account. Your account has been created successfully. If you have any questions, please contact us at: [email]<br><br>Have a nice day."
+  },
+  "veryfiMailError": {
+    "title_1": "Verification error:",
+    "description_1": "Thank you for trying to verify your account. Unfortunately, your verification link has expired. To register with us, please submit the form again.<br><br>Have a nice day."
+  }
+}
